@@ -1,4 +1,4 @@
-# shopcartquy
+# shopcart
 
 A new Flutter project.
 
